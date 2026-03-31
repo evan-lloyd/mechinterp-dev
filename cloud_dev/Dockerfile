@@ -1,6 +1,6 @@
 # 12.8.0 seems to be the most-supported version on runpod at the moment; may want to tweak if using a different
 # provider!
-FROM nvidia/cuda:12.8.0-runtime-ubuntu24.04
+FROM nvidia/cuda:13.2.0-runtime-ubuntu24.04
 
 RUN apt update -y && apt upgrade -y && \
     DEBIAN_FRONTEND=noninteractive apt install -y wget openssh-server curl git tmux rsync p7zip-full jq vim
